@@ -1,0 +1,69 @@
+[
+  {
+    "route": "/dashboard",
+    "firstLoadUncompressedJsBytes": 803698,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0vlcrksse1ta2.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0i~~pj_82km1w.js",
+      ".next\\static\\chunks\\048m_h-lxrh2h.js",
+      ".next\\static\\chunks\\12p9lte_pgob~.js",
+      ".next\\static\\chunks\\0h_z_i.xl2eqi.js",
+      ".next\\static\\chunks\\13h5n63ylpsje.js",
+      ".next\\static\\chunks\\16g.ca89g7fib.js",
+      ".next\\static\\chunks\\turbopack-0dlm9ohw7o.04.js"
+    ]
+  },
+  {
+    "route": "/register",
+    "firstLoadUncompressedJsBytes": 781665,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0vlcrksse1ta2.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0ern862r8~fu1.js",
+      ".next\\static\\chunks\\048m_h-lxrh2h.js",
+      ".next\\static\\chunks\\0h_z_i.xl2eqi.js",
+      ".next\\static\\chunks\\13h5n63ylpsje.js",
+      ".next\\static\\chunks\\16g.ca89g7fib.js",
+      ".next\\static\\chunks\\turbopack-0dlm9ohw7o.04.js"
+    ]
+  },
+  {
+    "route": "/login",
+    "firstLoadUncompressedJsBytes": 781172,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0vlcrksse1ta2.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\00kj8kg88tvx-.js",
+      ".next\\static\\chunks\\048m_h-lxrh2h.js",
+      ".next\\static\\chunks\\0h_z_i.xl2eqi.js",
+      ".next\\static\\chunks\\13h5n63ylpsje.js",
+      ".next\\static\\chunks\\16g.ca89g7fib.js",
+      ".next\\static\\chunks\\turbopack-0dlm9ohw7o.04.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 548172,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0vlcrksse1ta2.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0h_z_i.xl2eqi.js",
+      ".next\\static\\chunks\\13h5n63ylpsje.js",
+      ".next\\static\\chunks\\16g.ca89g7fib.js",
+      ".next\\static\\chunks\\turbopack-0dlm9ohw7o.04.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 548172,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\0vlcrksse1ta2.js",
+      ".next\\static\\chunks\\0d3shmwh5_nmn.js",
+      ".next\\static\\chunks\\0h_z_i.xl2eqi.js",
+      ".next\\static\\chunks\\13h5n63ylpsje.js",
+      ".next\\static\\chunks\\16g.ca89g7fib.js",
+      ".next\\static\\chunks\\turbopack-0dlm9ohw7o.04.js"
+    ]
+  }
+]
